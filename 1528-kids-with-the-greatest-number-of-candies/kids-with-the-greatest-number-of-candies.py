@@ -3,8 +3,5 @@ class Solution(object):
         result=[]
         maximum=max(candies)
         for x in candies:
-            if(x + extraCandies >= maximum):
-                result.append(True)
-            else:
-                result.append(False)
+            result.append(x + extraCandies >= maximum)
         return result
